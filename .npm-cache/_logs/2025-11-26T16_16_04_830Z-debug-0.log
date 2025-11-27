@@ -1,0 +1,28 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.3
+2 info using node@v22.19.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:E:\23\vibecheck-eats\.npmrc
+5 silly config load:file:C:\Users\lenovo\.npmrc
+6 silly config load:file:C:\Program Files\nodejs\node_global\etc\npmrc
+7 verbose title npm exec px vercel login
+8 verbose argv "exec" "--" "px" "vercel" "login"
+9 verbose logfile logs-max:10 dir:E:\23\vibecheck-eats\.npm-cache\_logs\2025-11-26T16_16_04_830Z-
+10 verbose logfile E:\23\vibecheck-eats\.npm-cache\_logs\2025-11-26T16_16_04_830Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 http fetch GET 200 https://registry.npmjs.org/px 2378ms (cache revalidated)
+14 verbose stack Error: could not determine executable to run
+14 verbose stack     at getBinFromManifest (C:\Program Files\nodejs\node_modules\npm\node_modules\libnpmexec\lib\get-bin-from-manifest.js:17:23)
+14 verbose stack     at exec (C:\Program Files\nodejs\node_modules\npm\node_modules\libnpmexec\lib\index.js:202:15)
+14 verbose stack     at async Npm.exec (C:\Program Files\nodejs\node_modules\npm\lib\npm.js:207:9)
+14 verbose stack     at async module.exports (C:\Program Files\nodejs\node_modules\npm\lib\cli\entry.js:74:5)
+15 verbose pkgid px@0.1.2
+16 error could not determine executable to run
+17 verbose cwd E:\23\vibecheck-eats
+18 verbose os Windows_NT 10.0.26100
+19 verbose node v22.19.0
+20 verbose npm  v10.9.3
+21 verbose exit 1
+22 verbose code 1
+23 error A complete log of this run can be found in: E:\23\vibecheck-eats\.npm-cache\_logs\2025-11-26T16_16_04_830Z-debug-0.log
